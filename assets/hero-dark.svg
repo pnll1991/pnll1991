@@ -1,17 +1,13 @@
 <svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
     <radialGradient id="vignette" cx="50%" cy="50%" r="65%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <!-- Pure black canvas -->
   <rect width="1200" height="280" rx="14" fill="#000000"/>
-  <rect width="1200" height="280" rx="14" fill="url(#grid)"/>
   <rect width="1200" height="280" rx="14" fill="url(#vignette)"/>
   <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" stroke="#27272A" stroke-width="1"/>
 
