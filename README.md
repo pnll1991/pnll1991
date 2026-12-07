@@ -10,9 +10,9 @@
 
 <div align="center">
 
-[![X / Twitter](https://img.shields.io/badge/@pnll1991-0F172A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pnll1991)
-[![GitHub](https://img.shields.io/badge/GitHub-pnll1991-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pnll1991)
-[![Location](https://img.shields.io/badge/Argentina-UTC--3-0284C7?style=for-the-badge)](#)
+[![X / Twitter](https://img.shields.io/badge/@pnll1991-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pnll1991)
+[![GitHub](https://img.shields.io/badge/GitHub-pnll1991-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pnll1991)
+[![Location](https://img.shields.io/badge/Argentina-UTC--3-27272A?style=for-the-badge)](#)
 
 </div>
 
